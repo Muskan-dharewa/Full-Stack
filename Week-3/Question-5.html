@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Question-5 </title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+        .btn {
+            background-color: blue;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: orange;
+        }
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: crimson;
+            margin: 80px auto;
+            animation: rotate 2s linear infinite;
+        }
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Transitions and Animations</h1>
+    <h2>1. CSS Transition</h2>
+    <button class="btn">Hover Over Me</button>
+    <h2>2. CSS Animation</h2>
+    <div class="box"></div>
+</body>
+</html>
