@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<head>
+    <title> Question 2 </title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        h1 {
+            color: darkblue;
+        }
+        .box {
+            width: 150px;
+            height: 100px;
+            padding: 20px;
+            margin: 10px;
+            border: 3px solid blue;
+            background-color: lightblue;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .box1 {
+            border-color: red;
+        }
+        .box2 {
+            border-color: green;
+        }
+        .box3 {
+            border-color: blue;
+        }
+        .block {
+            display: block;
+        }
+        .inline {
+            display: inline;
+        }
+        .inline-block {
+            display: inline-block;
+        }
+        .content-box {
+            box-sizing: content-box;
+            width: 150px;
+            padding: 20px;
+            border: 5px solid red;
+            background-color: pink;
+        }
+        .border-box {
+            box-sizing: border-box;
+            width: 150px;
+            padding: 20px;
+            border: 5px solid green;
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Box Model and Layout</h1>
+    <h2>1. Three Adjacent Divs</h2>
+    <div class="box box1 inline-block">Box 1</div>
+    <div class="box box2 inline-block">Box 2</div>
+    <div class="box box3 inline-block">Box 3</div>
+    <h2>2. Padding and Margin</h2>
+    <div class="box">
+        Padding and Margin
+    </div>
+    <h2>3. Display Properties</h2>
+    <h3>Block</h3>
+    <div class="block">Block 1</div>
+    <div class="block">Block 2</div>
+    <h3>Inline</h3>
+    <div class="inline">Inline 1</div>
+    <div class="inline">Inline 2</div>
+    <h3>Inline-Block</h3>
+    <div class="box inline-block">Inline Block 1</div>
+    <div class="box inline-block">Inline Block 2</div>
+    <h2>4. Border Radius</h2>
+    <div class="box" style="border-radius: 50px;">
+        Rounded Box
+    </div>
+    <h2>5. Box Sizing</h2>
+    <h3>Content Box</h3>
+    <div class="content-box">
+        Content Box
+    </div>
+    <h3>Border Box</h3>
+    <div class="border-box">
+        Border Box
+    </div>
+</body>
+</html>
