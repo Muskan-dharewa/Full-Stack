@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Question-3 </title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        .box {
+            width: 150px;
+            height: 80px;
+            margin: 15px;
+            padding: 10px;
+            background-color: lightblue;
+            border: 2px solid blue;
+        }
+        .static-box {
+            position: static;
+        }
+        .relative-box {
+            position: relative;
+            top: 20px;
+            left: 30px;
+            background-color: lightgreen;
+        }
+        .float-section {
+            padding: 20px;
+            background-color: white;
+            min-height: 160px;
+        }
+        .float-section img {
+            float: left;
+            width: 120px;
+            height: 120px;
+            margin-right: 15px;
+        }
+        .container {
+            position: relative;
+            height: 250px;
+            background-color: white;
+            margin: 20px;
+        }
+        .sidebar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 180px;
+            height: 100%;
+            background-color: lightcoral;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        .content {
+            margin-left: 200px;
+            padding: 20px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            background-color: darkblue;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            z-index: 100;
+        }
+        .scroll-content {
+            padding: 20px;
+            height: 700px;
+            background-color: #e6e6e6;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>My Website Header</h2>
+        <p>Scroll down to see the sticky effect</p>
+    </header>
+    <h2>1. Static and Relative Positioning</h2>
+    <div class="box static-box">
+        Static Box
+    </div>
+    <div class="box relative-box">
+        Relative Box
+    </div>
+    <div class="box static-box">
+        Another Static Box
+    </div>
+    <h2>2. Float an Image</h2>
+    <div class="float-section">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.zMFqKDHhNFfp6lBVvRXlmAHaGP?r=0&w=2997&h=2528&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sample Image">
+        <p>
+            This is an example of floating an image to the left
+            of a paragraph. 
+            Float is useful when we want text to flow around
+            images instead of appearing below them.
+        </p>
+    </div>
+    <h2>3. Two Column Layout</h2>
+    <div class="container">
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Home</p>
+            <p>About</p>
+            <p>Contact</p>
+        </div>
+        <div class="content">
+            <h2>Main Content</h2>
+            <p>
+                This is the main content area.
+                The sidebar is positioned absolutely
+                inside the parent container.
+            </p>
+        </div>
+    </div>
+    <div class="scroll-content">
+        <h2>4. Sticky Header Demonstration</h2>
+        <p>
+            Scroll down the page. The header will remain
+            visible at the top of the screen.
+        </p>
+        <h2>More Content</h2>
+        <p>This section creates extra scrolling space.</p>
+        <p>CSS positioning helps arrange webpage elements.</p>
+        <p>Static is the default positioning.</p>
+        <p>Relative moves an element from its original position.</p>
+        <p>Absolute positions an element relative to its positioned ancestor.</p>
+        <p>Fixed keeps an element at a fixed position.</p>
+        <p>Sticky switches between normal flow and fixed-like positioning.</p>
+    </div>
+</body>
+</html>
