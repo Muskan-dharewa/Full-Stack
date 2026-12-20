@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Question-6 </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .card {
+            background-color: white;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .caption {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+        }
+        .caption h3 {
+            margin: 0;
+            color: darkblue;
+        }
+        .caption p {
+            margin: 5px 0 0;
+            color: gray;
+        }
+        @media (max-width: 600px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Gallery</h1>
+    <div class="gallery">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Mountain landscape">
+            <div class="caption">
+                <div>
+                    <h3>Mountains</h3>
+                    <p>Beautiful nature</p>
+                </div>
+                <span>01</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Beach">
+            <div class="caption">
+                <div>
+                    <h3>Beach</h3>
+                    <p>Peaceful view</p>
+                </div>
+                <span>02</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600" alt="Forest">
+            <div class="caption">
+                <div>
+                    <h3>Forest</h3>
+                    <p>Green nature</p>
+                </div>
+                <span>03</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600" alt="Ocean">
+            <div class="caption">
+                <div>
+                    <h3>Ocean</h3>
+                    <p>Blue water</p>
+                </div>
+                <span>04</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Sunrise">
+            <div class="caption">
+                <div>
+                    <h3>Sunrise</h3>
+                    <p>Morning beauty</p>
+                </div>
+                <span>05</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=600" alt="Wildlife">
+            <div class="caption">
+                <div>
+                    <h3>Wildlife</h3>
+                    <p>Beautiful animals</p>
+                </div>
+                <span>06</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
